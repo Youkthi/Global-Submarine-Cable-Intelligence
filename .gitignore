@@ -1,0 +1,5 @@
+dashboard_env/
+.venv/
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
